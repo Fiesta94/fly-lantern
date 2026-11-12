@@ -1,0 +1,111 @@
+{
+  "expo": {
+    "name": "Fly Lantern",
+    "slug": "fly-lantern",
+    "scheme": "flylantern",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "automatic",
+    "backgroundColor": "#170f40",
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.fiesta.flylantern",
+      "buildNumber": "1",
+      "config": {
+        "usesNonExemptEncryption": false
+      },
+      "infoPlist": {
+        "CFBundleLocalizations": [
+          "en",
+          "es",
+          "zh-Hans",
+          "it",
+          "fr",
+          "de",
+          "ar",
+          "sw"
+        ]
+      }
+    },
+    "android": {
+      "package": "com.fiesta.flylantern",
+      "versionCode": 1,
+      "adaptiveIcon": {
+        "backgroundImage": "./assets/android-icon-background.png",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "blockedPermissions": [
+        "android.permission.RECORD_AUDIO",
+        "android.permission.SYSTEM_ALERT_WINDOW",
+        "android.permission.FOREGROUND_SERVICE",
+        "android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK",
+        "android.permission.READ_EXTERNAL_STORAGE",
+        "android.permission.WRITE_EXTERNAL_STORAGE"
+      ],
+      "predictiveBackGestureEnabled": false,
+      "permissions": [
+        "android.permission.RECORD_AUDIO",
+        "android.permission.MODIFY_AUDIO_SETTINGS",
+        "android.permission.FOREGROUND_SERVICE",
+        "android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK"
+      ]
+    },
+    "plugins": [
+      "expo-font",
+      [
+        "expo-audio",
+        {
+          "microphonePermission": false
+        }
+      ],
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/splash-icon.png",
+          "imageWidth": 240,
+          "resizeMode": "contain",
+          "backgroundColor": "#170f40",
+          "dark": {
+            "image": "./assets/splash-icon.png",
+            "backgroundColor": "#170f40"
+          }
+        }
+      ],
+      [
+        "expo-localization",
+        {
+          "supportedLocales": {
+            "ios": [
+              "en",
+              "es",
+              "zh-Hans",
+              "it",
+              "fr",
+              "de",
+              "ar",
+              "sw"
+            ],
+            "android": [
+              "en",
+              "es",
+              "zh-CN",
+              "it",
+              "fr",
+              "de",
+              "ar",
+              "sw"
+            ]
+          }
+        }
+      ]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "575fdcc2-2c49-4e7d-a9d5-7810bb26a4dc"
+      }
+    },
+    "owner": "fiesta94"
+  }
+}

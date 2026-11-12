@@ -1,0 +1,46 @@
+{
+  "name": "fly-lantern",
+  "version": "1.0.0",
+  "main": "index.ts",
+  "dependencies": {
+    "@expo-google-fonts/fredoka": "^0.4.1",
+    "@expo/vector-icons": "^15.0.2",
+    "@react-native-async-storage/async-storage": "2.2.0",
+    "@shopify/react-native-skia": "2.14.0",
+    "expo": "~58.0.23",
+    "expo-audio": "~58.0.11",
+    "expo-font": "~58.0.11",
+    "expo-haptics": "~58.0.7",
+    "expo-linear-gradient": "~58.0.3",
+    "expo-localization": "~58.0.5",
+    "expo-splash-screen": "~58.0.13",
+    "expo-status-bar": "~58.0.4",
+    "expo-system-ui": "~58.0.7",
+    "react": "19.3.0",
+    "react-native": "0.88.1",
+    "react-native-safe-area-context": "~5.11.1"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.6",
+    "@types/react": "~19.3.0",
+    "tsx": "^4.23.15",
+    "typescript": "~6.0.3"
+  },
+  "scripts": {
+    "start": "expo start",
+    "android": "expo start --android",
+    "ios": "expo start --ios",
+    "typecheck": "tsc --noEmit",
+    "test": "tsx tests/engine.test.ts",
+    "doctor": "expo-doctor",
+    "set-id": "node tools/set-app-id.js",
+    "icons": "python3 tools/make_icons.py",
+    "build:android": "npx --yes eas-cli@latest build --platform android --profile production",
+    "build:ios": "npx --yes eas-cli@latest build --platform ios --profile production",
+    "build:preview": "npx --yes eas-cli@latest build --platform android --profile preview",
+    "submit:android": "npx --yes eas-cli@latest submit --platform android --profile production",
+    "submit:ios": "npx --yes eas-cli@latest submit --platform ios --profile production"
+  },
+  "private": true,
+  "description": "Fly Lantern: a one-tap arcade game about a firefly and floating paper lanterns."
+}
